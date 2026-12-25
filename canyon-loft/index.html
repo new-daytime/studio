@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Box Canyon Tiny Home</title>
+<meta name="claude:search" content="A scroll-driven project site for a 400 square foot owner-builder tiny home with a sleeping loft in a California canyon. Scrolling assembles a 3D model piece by piece from gravel and concrete piers to the metal roof, then walks the camera through the interior and up the stair to the loft. It also has the full blueprint set, key numbers and build costs, in a dark canyon and sandstone look like an architecture studio launch page.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efe7d8,#12150f);--ink:light-dark(#1d2219,#ece5d6);--soft:light-dark(#575b50,#aaa497);--deep:#12150f;--sand:#e8dcc6;--acc:light-dark(#1f6fd1,#7cbcff);--line:light-dark(#d2c6b0,#2a3226);--card:light-dark(#f7f2e9,#1a1f17)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:800}h2{font-size:clamp(32px,4.6vw,52px)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}a{color:var(--acc)}[hidden]{display:none!important}
+button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;gap:8px 22px;flex-wrap:wrap;align-items:center;padding:14px 20px;color:#ece5d6;background:linear-gradient(#12150fcc,#12150f00)}
+.top b{font-weight:800;font-size:17px;margin-right:auto}.top a{color:#d7cfbf;text-decoration:none;font-size:14px}.top a:hover{color:#fff}
+#film{position:relative;height:900vh;background:#0d0f0b}#fstick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#fc{position:absolute;inset:0;display:block;width:100%;height:100%;background:#0d0f0b url(film/poster.jpg) center/cover no-repeat}
+@media (max-aspect-ratio:1/1){#fc{background-size:190% auto}}
+#fnext{position:absolute;right:16px;bottom:24px;color:#ece5d6;background:#12150fcc;border:1px solid #ffffff40;border-radius:999px;padding:10px 16px;text-decoration:none;font-size:14px;opacity:0;transition:opacity .4s;pointer-events:none}#fnext.on{opacity:1;pointer-events:auto}
+@media(max-width:640px){#fplay{top:104px;right:12px}#fnext{bottom:auto;top:156px;right:12px}}
+#fcap{position:absolute;left:20px;bottom:24px;max-width:min(440px,calc(100% - 40px));background:#12150fe6;color:#ece5d6;border-radius:14px;padding:16px 18px;border:1px solid #2f3829;transition:opacity .3s}
+#fcap h3{margin:0 0 4px;font-size:22px}#fcap p{margin:0;color:#c9c1b1;font-size:15px}
+#fplay{position:absolute;right:16px;top:64px;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:#e9b872;color:#1d1608;font-weight:700;font-size:15px;box-shadow:0 6px 24px #0006}
+#fbar{position:absolute;left:0;right:0;top:0;height:4px;background:#ffffff1a}#fbar i{display:block;height:100%;width:0;background:#e9b872}
+.m3d{background:#0d0f0b;color:#efe9dc;text-align:center;padding:40px 20px 10px}.m3d h2{margin:0 0 6px}.m3d p{margin:0 auto;color:#b9b3a6;max-width:620px}
+@media(max-width:640px){#fcap{left:12px;bottom:16px;max-width:calc(100% - 24px)}#fcap h3{font-size:19px}}
+#story{position:relative;height:1500vh;background:var(--deep)}
+#stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#stick canvas{display:block;width:100%;height:100%}
+#load{position:absolute;inset:0;display:grid;place-items:center;color:#cfc7b6;font-weight:600;background:var(--deep)}
+.intro{position:absolute;left:0;right:0;top:18vh;padding:0 20px;max-width:1240px;margin:0 auto;color:#fff;text-shadow:0 2px 24px #0008;transition:opacity .4s}
+.intro h1{font-size:clamp(44px,8vw,96px)}.intro p{font-size:clamp(17px,2vw,21px);max-width:34ch;margin:14px 0 0;color:#efe8da}
+.intro small{display:inline-flex;align-items:center;gap:10px;margin-top:24px;font-size:15px;color:#fff;background:#12150fb3;border:1px solid #ffffff40;border-radius:999px;padding:10px 16px}
+.intro small i{font-style:normal;display:inline-block;animation:bob 1.4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(5px)}}
+#play{position:absolute;right:20px;bottom:24px;min-height:48px;padding:0 20px;border-radius:999px;border:0;background:#7cbcff;color:#0e1a26;font-weight:700;font-size:16px;box-shadow:0 6px 24px #0006}
+#pbar{position:absolute;left:0;right:0;top:0;height:4px;background:#ffffff1a}#pbar i{display:block;height:100%;width:0;background:#7cbcff}
+@media(max-width:640px){#play{bottom:auto;top:64px;right:12px;min-height:44px}}
+.cap{position:absolute;left:20px;bottom:24px;max-width:min(420px,calc(100% - 40px));background:#12150fe6;color:#ece5d6;border-radius:14px;padding:16px 18px;transition:opacity .3s;border:1px solid #2f3829}
+.cap em{font-style:normal;font-size:13px;color:#7cbcff;font-weight:600}.cap h3{font-size:24px;margin:4px 0 6px}.cap p{margin:0;font-size:15px;color:#cfc7b6}
+.rail{position:absolute;right:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:6px}
+.rail i{display:block;width:6px;height:22px;border-radius:3px;background:#ffffff2e}.rail i.on{background:#7cbcff}
+@media(max-width:640px){.rail{display:none}.cap{bottom:16px;left:12px;max-width:calc(100% - 24px)}.cap h3{font-size:20px}}
+</style>
+<header class="top"><b>Box Canyon Tiny Home</b><a href="#film">Film</a><a href="3d/">3D model</a><a href="#real">Renders</a><a href="#plans">Blueprints</a><a href="#numbers">Numbers</a><a href="#reality">Reality check</a></header>
+<section id="film" aria-label="Realistic build and walkthrough film">
+<div id="fstick"><canvas id="fc"></canvas>
+<div id="fbar"><i></i></div><button id="fplay" aria-pressed="false">▶ Play</button>
+<div id="fcap"><h3 id="fct">Canyon Loft 400</h3><p id="fcp">A 20 × 20 home on nine concrete piers in Box Canyon. Watch it go up.</p></div>
+<a id="fnext" href="#real">See the renders ↓</a></div></section>
+
+<style>
+#ph{position:absolute;inset:0;pointer-events:none;z-index:1}.cap,#play,#pbar,.intro,.rail,#load{z-index:2}#ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;will-change:opacity,transform}#ph span{position:absolute;left:12px;top:64px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;padding:4px 10px;border-radius:8px;opacity:0}
+.real{background:#11140f;color:#efe9dc;padding:56px 0}.real h2{margin:0 0 6px}.real p{color:#b9b3a6;max-width:640px}
+.rg{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}.rg figure{margin:0;border-radius:12px;overflow:hidden;position:relative;background:#222}
+.rg figure.big{grid-column:1/-1}.rg img{display:block;width:100%;height:auto}.rg figcaption{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:8px;font-size:14px}
+@media(max-width:700px){.rg{grid-template-columns:1fr}}
+.band{background:var(--sand);color:#1d2219}
+.band .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px;padding-top:34px;padding-bottom:34px}
+.band b{display:block;font-size:clamp(30px,4vw,44px);font-weight:800;line-height:1.05}.band small{font-size:14px;color:#4b4f45}
+.sec{padding:64px 0}.lede{color:var(--soft);max-width:64ch;margin:12px 0 28px;font-size:17px}
+</style>
+<section class="real" id="real"><div class="wrap"><h2>What it could look like, for real</h2><p>Photo-real renders made from the same 3D model, so the roof slope, windows, loft and stair match the plans.</p>
+<div class="rg"><figure class="big"><img src="renders/ext.jpg" alt="Exterior of the tiny home on a gravel pad in Box Canyon hills" loading="lazy" width="2000" height="1125"><figcaption>Exterior, front</figcaption></figure>
+<figure><img src="renders/living.jpg" alt="Open living room with loft above and bathroom door" loading="lazy" width="2000" height="1125"><figcaption>Living + loft</figcaption></figure>
+<figure><img src="renders/kitchen.jpg" alt="Kitchen under the loft" loading="lazy" width="2000" height="1125"><figcaption>Kitchen</figcaption></figure>
+<figure class="big"><img src="renders/loft.jpg" alt="View from the loft bedroom over the cable rail" loading="lazy" width="2000" height="1125"><figcaption>Loft bedroom view</figcaption></figure></div></div></section>
+<section class="band" id="numbers" aria-label="Key numbers"><div class="wrap">
+<div><b>400 sq ft</b><small>open ground floor</small></div>
+<div><b>158 sq ft</b><small>loft bedroom</small></div>
+<div><b>12 → 16 ft</b><small>single-slope ceiling</small></div>
+<div><b>14 risers</b><small>L-stair with corner landing</small></div>
+<div><b>9 piers</b><small>raised wood floor</small></div>
+</div></section>
+
+<style>
+.sh{margin:0 0 26px;background:#fff;border:1.5px solid var(--line);border-radius:12px;overflow:hidden}.sh figcaption{padding:10px 14px;font-size:15px;color:#1d2219;border-bottom:1px solid #e4ddd0}.sh img{display:block;width:100%;height:auto}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.gal a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;overflow:hidden}
+.gal img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;background:#fff}
+.gal span{display:block;padding:10px 14px 12px;font-size:14px}.gal span b{display:block;font-size:16px}
+#lb{position:fixed;inset:0;z-index:50;background:#0d0f0bf2;touch-action:none;overflow:hidden}
+#lb img{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none;user-select:none;-webkit-user-drag:none;background:#fff}
+#lb .bar2{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:8px;background:#1d221a;border:1px solid #333b2e;border-radius:999px;padding:6px}
+#lb .bar2 button,#lbx{min-width:48px;height:48px;border-radius:999px;border:0;background:#2c3428;color:#fff;font-size:18px;font-weight:700;padding:0 14px}
+#lbx{position:absolute;right:14px;top:14px}#lbt{position:absolute;left:16px;top:22px;color:#ece5d6;font-weight:600}
+.dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:12px 18px;min-height:44px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
+</style>
+<section class="sec" id="plans"><div class="wrap">
+<h2>The blueprints</h2>
+<p class="lede">Fourteen sheets drawn to scale on a 24 × 36 set: plans, elevations, sections, the stair and the foundation down to where each pier gets dug. Every sheet is below at full size. Pinch to zoom in on details.</p>
+<div id="gal"></div>
+
+<div id="lb" hidden role="dialog" aria-label="Blueprint viewer"><img id="lbi" alt=""><div id="lbt"></div><button id="lbx" aria-label="Close">✕</button>
+<div class="bar2"><button id="lbp" aria-label="Previous sheet">‹</button><button id="lbo" aria-label="Zoom out">−</button><button id="lbf">Fit</button><button id="lbin" aria-label="Zoom in">+</button><button id="lbn" aria-label="Next sheet">›</button></div></div>
+</div></section>
+
+<style>
+#decide{background:var(--card)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.opt{border:1.5px solid var(--line);border-radius:14px;padding:18px;background:var(--bg)}
+.opt.pick{border-color:var(--acc)}.opt em{font-style:normal;font-weight:600;font-size:13px;color:var(--acc)}.opt h3{font-size:22px;margin:4px 0 8px}.opt p{margin:0;font-size:15px}
+.bar{height:10px;border-radius:5px;background:var(--line);margin:12px 0 4px}.bar i{display:block;height:100%;border-radius:5px;background:var(--acc)}
+.opt small{color:var(--soft);font-size:13px}
+</style>
+<section class="sec" id="decide"><div class="wrap">
+<h2>Why an L-stair in the corner</h2>
+<p class="lede">The loft is the bedroom, so the stair has to carry a mattress up and be safe at night. Bar = floor space used.</p>
+<div class="two">
+<div class="opt pick"><em>Chosen</em><h3>L-stair with landing</h3><p>Three steps along the front wall, a 3 × 3 landing in the corner, nine steps up the right wall. Storage and the water heater go underneath. Cut 2×12 stringers: the easiest stair for an owner-builder.</p><div class="bar"><i style="width:55%"></i></div><small>≈36 sq ft</small></div>
+<div class="opt"><em>Considered</em><h3>Spiral kit</h3><p>Saves a little floor and bolts together easily. But you can't move a mattress or dresser up it, and it's awkward at night and with kids.</p><div class="bar"><i style="width:38%"></i></div><small>≈25 sq ft</small></div>
+<div class="opt"><em>Considered</em><h3>Straight run</h3><p>Simple to build, but needs about 11 ft of wall plus a landing at the bottom. In a 20 × 20 room that eats the living space.</p><div class="bar"><i style="width:75%"></i></div><small>≈45 sq ft</small></div>
+</div>
+</div></section>
+
+<style>
+#reality{background:var(--deep);color:#ece5d6}#reality .lede{color:#b3ad9f}
+.rc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.rc div{border-top:3px solid #7cbcff;padding-top:12px}.rc b{display:block;font-size:24px;font-weight:800;line-height:1.1;margin-bottom:6px}.rc p{margin:0;color:#cfc7b6;font-size:15px}
+footer{background:var(--deep);color:#8f897d;font-size:14px;padding:0 0 34px}
+</style>
+<section class="sec" id="reality"><div class="wrap">
+<h2>Before it gets built</h2>
+<p class="lede">Four things decide whether this version gets permitted as drawn.</p>
+<div class="rc">
+<div><b>Height limit</b><p>The fire-zone ADU path allows 16 to 20 ft. This design is about 19½ ft. At 16 ft the loft becomes storage only.</p></div>
+<div><b>Septic</b><p>Environmental Health has to confirm the existing system can take one more bathroom.</p></div>
+<div><b>Fire zone</b><p>Class A metal roof, ember vents, fiber-cement siding, tempered glass, an enclosed crawl space and a gravel border.</p></div>
+<div><b>$60k–$120k</b><p>A rough all-in range doing your own labor, with a 15% cushion. The real number comes from a bill of materials.</p></div>
+</div>
+</div></section>
+<footer><div class="wrap">Concept design, not for construction. Structure, energy and fire-zone items need licensed review. Site, drawings and 3D model built in-house by AR Summit Systems.</div></footer>
+
+<script>
+{
+const S=[["G001","Cover + project data"],["A101","Ground floor plan"],["A102","Loft bedroom + roof plan"],["A201","Front + rear elevations"],["A202","Side elevations"],["A301","Building sections"],["A401","Stair + guard details"],["S101","Foundation: where to dig"],["S102","Pier + gravel details"],["S201","Loft + roof framing"],["S301","Shear walls + schedules"],["A501","Wall section + assemblies"],["E101","Electrical + lighting"],["PM101","Plumbing + mechanical"]];
+document.getElementById('gal').innerHTML=S.map(s=>`<figure class="sh"><figcaption><b>${s[0]}</b> ${s[1]}</figcaption><img src="plans/${s[0]}.jpg" alt="Sheet ${s[0]}, ${s[1]}" loading="lazy" width="2880" height="1920"></figure>`).join('');
+const lb=document.getElementById('lb'),im=document.getElementById('lbi'),lt=document.getElementById('lbt');let cur=0,sc=1,tx=0,ty=0,fit=1;
+const ap=()=>{im.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`};
+const doFit=()=>{const w=lb.clientWidth,h=lb.clientHeight-80;fit=Math.min(w/im.naturalWidth,h/im.naturalHeight);sc=fit;tx=(w-im.naturalWidth*sc)/2;ty=(h-im.naturalHeight*sc)/2+10;ap()};
+const zoomAt=(f,cx,cy)=>{const n=Math.min(fit*8,Math.max(fit*.8,sc*f));tx=cx-(cx-tx)*n/sc;ty=cy-(cy-ty)*n/sc;sc=n;ap()};
+const open=i=>{cur=(i+S.length)%S.length;lt.textContent=S[cur][0]+' · '+S[cur][1];im.onload=doFit;im.src='plans/'+S[cur][0]+'.jpg';lb.hidden=false;document.body.style.overflow='hidden'};
+const close=()=>{lb.hidden=true;document.body.style.overflow=''};
+
+document.getElementById('lbx').onclick=close;document.getElementById('lbf').onclick=doFit;
+document.getElementById('lbin').onclick=()=>zoomAt(1.5,lb.clientWidth/2,lb.clientHeight/2);document.getElementById('lbo').onclick=()=>zoomAt(1/1.5,lb.clientWidth/2,lb.clientHeight/2);
+document.getElementById('lbp').onclick=()=>open(cur-1);document.getElementById('lbn').onclick=()=>open(cur+1);
+addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowRight')open(cur+1);if(e.key==='ArrowLeft')open(cur-1)});
+const pts=new Map();let pd=0,lastTap=0;
+lb.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;lb.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ const t=Date.now();if(pts.size===1&&t-lastTap<300){sc>fit*1.2?doFit():zoomAt(2.5,e.clientX,e.clientY)}lastTap=t});
+lb.addEventListener('pointermove',e=>{const p=pts.get(e.pointerId);if(!p)return;const ox=p.x,oy=p.y;p.x=e.clientX;p.y=e.clientY;
+ if(pts.size===2){const a=[...pts.values()],d=Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y),cx=(a[0].x+a[1].x)/2,cy=(a[0].y+a[1].y)/2;if(pd)zoomAt(d/pd,cx,cy);pd=d}
+ else{tx+=e.clientX-ox;ty+=e.clientY-oy;ap()}});
+const up=e=>{pts.delete(e.pointerId);if(pts.size<2)pd=0};lb.addEventListener('pointerup',up);lb.addEventListener('pointercancel',up);
+lb.addEventListener('wheel',e=>{e.preventDefault();zoomAt(e.deltaY<0?1.15:1/1.15,e.clientX,e.clientY)},{passive:false});
+addEventListener('resize',()=>{if(!lb.hidden)doFit()});
+
+}
+</script>
+<script>
+(()=>{const F=document.getElementById('film'),c=document.getElementById('fc'),x=c.getContext('2d'),bar=document.querySelector('#fbar i'),ct=document.getElementById('fct'),cp=document.getElementById('fcp'),pb=document.getElementById('fplay'),nx=document.getElementById('fnext');
+const CAPS=[[0, "Nine concrete piers", "The pad is graded and graveled, then nine piers go in on a 3 × 3 grid."], [1.6, "Floor and framing", "Girders, joists and subfloor, then the walls and the single-slope roof."], [6.2, "Finished", "Board-and-batten siding, a metal roof and big front glass."], [8.9, "Up the steps and in", "Concrete entry steps lead up to the front door."], [14.9, "Living room", "Vaulted ceiling, 16 ft at the back. The bathroom is the only closed room."], [16.4, "Kitchen", "Kitchen and bath sit under the loft, so the living room keeps the full height."], [18.4, "Up the L-stair", "Three steps to a corner landing, then a turn and up along the side wall."], [21.0, "Loft bedroom", "Step into the loft, turn around, and look down over the rail to the front windows."]],N=283,FPS=10,FW=1280,FH=720,NS=Math.ceil(N/4),sh=new Array(NS);let ci=-2,last=-1;
+const p=()=>{const r=F.getBoundingClientRect(),h=r.height-innerHeight;return Math.min(1,Math.max(0,-r.top/h))};
+const ok=k=>sh[k]&&sh[k].complete&&sh[k].naturalWidth;
+function size(){const d=Math.min(devicePixelRatio||1,2);c.width=innerWidth*d;c.height=innerHeight*d;last=-1;draw()}
+function blit(i,al){const k=i>>2,j=i&3,cw=c.width,ch=c.height,s=cw<ch?cw/FW*1.9:Math.max(cw/FW,ch/FH),w=FW*s,h=FH*s;x.globalAlpha=al;x.drawImage(sh[k],(j&1)*FW,(j>>1)*FH,FW,FH,(cw-w)/2,(ch-h)/2,w,h);x.globalAlpha=1}
+function paint(f){const i=Math.floor(f),t=f-i;x.fillStyle='#0d0f0b';x.fillRect(0,0,c.width,c.height);blit(i,1);if(t>.02&&i+1<N&&ok((i+1)>>2))blit(i+1,t)}
+function cap(t){let n=-1;CAPS.forEach((q,j)=>{if(t>=q[0])n=j});if(n!==ci){ci=n;if(n>=0){ct.textContent=CAPS[n][1];cp.textContent=CAPS[n][2]}}}
+let cur=0,tgt=0,raf=0;
+function draw(){const q=p();tgt=q*(N-1);bar.style.width=(q*100)+'%';cap(tgt/FPS);nx.classList.toggle('on',q>.985);if(!raf)raf=requestAnimationFrame(tick)}
+function tick(){raf=0;cur+= (tgt-cur)*.35;if(Math.abs(tgt-cur)<.01)cur=tgt;let f=cur;let i=Math.floor(f);while(i>0&&!ok(i>>2)){i--;f=i}
+if(ok(i>>2)&&Math.abs(f-last)>.004){paint(f);last=f}if(cur!==tgt)raf=requestAnimationFrame(tick)}
+function load(k){const im=new Image();im.decoding='async';im.onload=()=>{last=-1;draw()};im.src=`film/h/${String(k).padStart(3,'0')}.jpg`;sh[k]=im}
+const order=[];for(let st=8;st>=1;st>>=1)for(let k=0;k<NS;k+=st)if(!order.includes(k))order.push(k);
+let oi=0,live=0;(function more(){while(live<4&&oi<order.length){const k=order[oi++];live++;load(k);sh[k].addEventListener('load',()=>{live--;more()});sh[k].addEventListener('error',()=>{live--;more()})}})();
+addEventListener('scroll',()=>requestAnimationFrame(draw),{passive:true});addEventListener('resize',size);size();
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;let auto=false,lt=0;
+const setA=on=>{auto=on;pb.setAttribute('aria-pressed',on);pb.textContent=on?'❚❚ Pause':'▶ Play';if(on){if(p()>=.999)scrollTo(0,F.offsetTop);lt=performance.now();requestAnimationFrame(step)}};
+function step(t){if(!auto)return;const dt=Math.min(.05,(t-lt)/1000);lt=t;const h=F.offsetHeight-innerHeight;scrollBy(0,h*dt/(N/FPS));if(p()>=.999){setA(false);return}requestAnimationFrame(step)}
+pb.onclick=()=>setA(!auto);['wheel','touchmove','keydown'].forEach(e=>addEventListener(e,()=>{if(auto)setA(false)},{passive:true}));
+if(!RM)setTimeout(()=>{if(p()<.02)setA(true)},1800);
+})();
+</script>
+</body>
+</html>
