@@ -1,0 +1,82 @@
+<!doctype html><html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="google" content="notranslate">
+<title>Modern Decor · Tile & Stone Gallery — theme preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b1916;--soft:#6d665d;--line:#e4ddd2;--bg:#f7f4ef;--paper:#fffdf9;--gold:#b08d57;--serif:"Cormorant Garamond",Georgia,serif;--sans:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{width:min(1240px,calc(100% - 48px));margin:0 auto}
+.bar{background:var(--ink);color:#e9e2d6;font-size:12.5px;letter-spacing:.06em;text-align:center;padding:9px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(247,244,239,.86);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .4s,background .4s}
+header.s{border-color:var(--line);background:rgba(247,244,239,.96)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{font-family:var(--serif);font-size:26px;letter-spacing:.14em;text-transform:uppercase;line-height:1}.logo small{display:block;font:500 10px/1 var(--sans);letter-spacing:.32em;color:var(--soft);margin-top:6px}
+.links{display:flex;gap:34px;font-size:13.5px;letter-spacing:.04em}.links a{position:relative}.links a:after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.2,.7,.2,1)}.links a:hover:after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border:1px solid var(--ink);font-size:13px;letter-spacing:.1em;text-transform:uppercase;transition:background .35s,color .35s}.btn.dark{background:var(--ink);color:var(--paper)}.btn:hover{background:var(--ink);color:var(--paper)}.btn.dark:hover{background:transparent;color:var(--ink)}
+.hero{position:relative;height:min(92vh,880px);overflow:hidden;background:#cfc6b8}
+.hero img{transform:scale(1.08);animation:kb 14s cubic-bezier(.2,.6,.2,1) forwards}@keyframes kb{to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,18,15,.62),rgba(20,18,15,.12) 62%)}
+.hero .in{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:9vh;color:#fbf8f2}
+.eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}.hero .eyebrow{color:#e3c99c}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,7vw,96px);line-height:.98;letter-spacing:-.01em;margin:18px 0 22px;max-width:11ch}h1 em{font-style:italic}
+.hero p{max-width:44ch;font-size:17px;color:#ece5d9}.hero .ctas{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}.hero .btn{border-color:#fbf8f2;color:#fbf8f2}.hero .btn.dark{background:#fbf8f2;color:var(--ink)}.hero .btn:hover{background:#fbf8f2;color:var(--ink)}
+.hero .tag{position:absolute;right:24px;bottom:24px;z-index:2;font-size:12px;color:#e9e2d6;letter-spacing:.06em}
+.up{animation:up 1.1s cubic-bezier(.2,.7,.2,1) both}.up.b{animation-delay:.15s}.up.c{animation-delay:.3s}@keyframes up{from{opacity:0;transform:translateY(22px)}}
+section{padding:120px 0}.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:48px}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4.4vw,58px);line-height:1.02;margin-top:14px}h2 em{font-style:italic;color:var(--soft)}
+.more{font-size:13px;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:4px;white-space:nowrap}
+.looks{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}.look .ph{aspect-ratio:3/4;overflow:hidden;background:#ddd5c8}
+.ph img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}a:hover .ph img{transform:scale(1.04)}
+.cap{display:flex;justify-content:space-between;align-items:baseline;padding-top:14px;font-size:14px;border-top:1px solid var(--line);margin-top:14px}.cap em{font-family:var(--serif);font-size:17px;color:var(--soft)}
+.split{display:grid;grid-template-columns:1.15fr 1fr;gap:72px;align-items:center}.split .ph{aspect-ratio:4/5;overflow:hidden}
+.split p{color:var(--soft);font-size:17px;margin:22px 0 34px;max-width:42ch}
+.stats{display:flex;gap:44px;margin:8px 0 38px}.stats b{display:block;font-family:var(--serif);font-weight:400;font-size:42px;line-height:1}.stats span{font-size:12.5px;color:var(--soft);letter-spacing:.04em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 28px}.card .ph{aspect-ratio:4/3;overflow:hidden;background:#ddd5c8}
+.meta{padding-top:18px}.meta h3{font-family:var(--serif);font-weight:500;font-size:25px;line-height:1.1}.meta p{font-size:13.5px;color:var(--soft);margin:6px 0 12px}.ask{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.trade{position:relative;color:#fbf8f2;overflow:hidden;padding:0}.trade .bgimg{position:absolute;inset:0}.trade:after{content:"";position:absolute;inset:0;background:rgba(22,20,17,.66)}
+.trade .in{position:relative;z-index:2;padding:140px 0;max-width:640px}.trade h2{color:#fbf8f2}.trade p{color:#e3dccf;font-size:17px;margin:20px 0 34px}.trade .btn{border-color:#fbf8f2;color:#fbf8f2}.trade .btn:hover{background:#fbf8f2;color:var(--ink)}
+.trade ul{list-style:none;display:grid;gap:10px;margin:0 0 36px;font-size:15px}.trade li:before{content:"— ";color:#e3c99c}
+.visit{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px;border-top:1px solid var(--line);padding-top:48px}.visit h4{font:600 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--soft);margin-bottom:16px}.visit p{font-family:var(--serif);font-size:24px;line-height:1.3}
+footer{background:var(--ink);color:#bdb4a6;padding:70px 0 40px;font-size:13.5px}footer .logo{color:#fbf8f2}footer .row{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}footer .fine{margin-top:50px;padding-top:24px;border-top:1px solid #3a352f;font-size:12px}
+/* scroll reveal: content is ALWAYS visible; it only drifts up a little and sharpens */
+.js .rv{transform:translateY(26px);opacity:.35;transition:transform 1s cubic-bezier(.2,.7,.2,1) var(--d,0ms),opacity 1s ease var(--d,0ms)}
+.js .rv.on{transform:none;opacity:1}
+.js .rv .ph img{transform:scale(1.07)}.js .rv.on .ph img{transform:scale(1);transition:transform 1.8s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}.js .rv.on:hover .ph img{transform:scale(1.04);transition-delay:0ms}
+@media (prefers-reduced-motion:reduce){.js .rv,.js .rv .ph img,.hero img,.up{transform:none!important;opacity:1!important;animation:none!important;transition:none!important}}
+@media (max-width:900px){.links{display:none}.looks{grid-template-columns:repeat(2,1fr)}.looks .look:last-child{grid-column:span 2}.looks .look:last-child .ph{aspect-ratio:16/9}.split{grid-template-columns:1fr;gap:36px}.grid{grid-template-columns:1fr 1fr;gap:30px 16px}.meta h3{font-size:20px}.visit{grid-template-columns:1fr}section{padding:80px 0}.head{flex-direction:column;align-items:start}.nav .btn{padding:11px 16px;font-size:11px}}
+@media (max-width:520px){.grid{grid-template-columns:1fr}.wrap{width:calc(100% - 36px)}.stats{gap:28px}}
+</style></head><body>
+<script>document.documentElement.classList.add('js')</script>
+<div class="bar">Showroom open to homeowners &amp; contractors · Hablamos español · Sun Valley, CA</div>
+<header id="hd"><div class="wrap nav"><a class="logo" href="#">Modern Decor<small>Tile &amp; Stone Gallery</small></a>
+<nav class="links"><a href="#looks">Shop by look</a><a href="#featured">Collections</a><a href="#trade">For contractors</a><a href="#visit">Visit</a></nav>
+<a class="btn dark" href="#visit">Book a visit</a></div></header>
+<div class="hero"><img src="https://elysiumtile.com/static/images/product/750/750_1658-1524612512-amb.2_pav_calacatta_gold_60x120_riv_nero_marq_decoro_160x160.jpg" alt="Classici Calacatta Gold in a finished room" fetchpriority="high">
+<div class="in"><div class="wrap"><div class="eyebrow up">Tile &amp; Stone Gallery · Sun Valley, CA</div>
+<h1 class="up b">Stone that <em>finishes</em> the room.</h1>
+<p class="up c">Porcelain, marble-look and natural stone from top importers — picked in person, priced for real projects.</p>
+<div class="ctas up c"><a class="btn dark" href="#visit">Book a showroom visit</a><a class="btn" href="tel:+18188002865">Call 818-800-2865</a></div></div></div>
+<div class="tag">Shown: Classici Calacatta Gold</div></div>
+<section id="looks"><div class="wrap"><div class="head rv"><div><div class="eyebrow">Shop by look</div><h2>Start with a feeling, <em>not a SKU.</em></h2></div><a class="more" href="#">All tile</a></div>
+<div class="looks"><a class="look rv" href="#" style="--d:0ms"><div class="ph"><img src="https://elysiumtile.com/static/images/product/750/750_3175-AN%20DOLOMITE%20BATHROOM%20%281%29.jpg" alt="Marble look tile in a room" loading="lazy"></div><div class="cap"><span>Marble look</span><em>Mármol</em></div></a><a class="look rv" href="#" style="--d:80ms"><div class="ph"><img src="https://elysiumtile.com/static/images/product/750/750_4457-pearl%20room%202.jpg" alt="Stone look tile in a room" loading="lazy"></div><div class="cap"><span>Stone look</span><em>Piedra</em></div></a><a class="look rv" href="#" style="--d:160ms"><div class="ph"><img src="https://elysiumtile.com/static/images/product/750/750_4842-25-03-28-12-53-18%20AMB_NORWAY%20MAPLE%2020X120.jpg" alt="Wood look tile in a room" loading="lazy"></div><div class="cap"><span>Wood look</span><em>Madera</em></div></a><a class="look rv" href="#" style="--d:240ms"><div class="ph"><img src="https://bosphorusimports.com/cdn/uploads/capsule/products/196/beyond_dust_room_2__78781.jpg" alt="Concrete look tile in a room" loading="lazy"></div><div class="cap"><span>Concrete look</span><em>Concreto</em></div></a><a class="look rv" href="#" style="--d:320ms"><div class="ph"><img src="https://elysiumtile.com/static/images/product/750/750_2191-AMBIENT_Aquastyle_PentaVanguardPool_PENTAFORESTBLUE_2003568_OnixMosaico.jpg" alt="Color &amp; pattern tile in a room" loading="lazy"></div><div class="cap"><span>Color &amp; pattern</span><em>Color</em></div></a></div></div></section>
+<section style="background:var(--paper)"><div class="wrap split"><div class="ph rv"><img src="https://elysiumtile.com/static/images/product/750/750_3197-CSA_AKOYA_Ocean90180%20Kry_living.jpg" alt="Large-format porcelain in a living room" loading="lazy"></div>
+<div class="rv" style="--d:120ms"><div class="eyebrow">The gallery</div><h2>See it in person <em>before it's on your floor.</em></h2>
+<p>Photos can't show you texture, veining or how a tile catches afternoon light. Walk the showroom, hold the samples, and leave with a plan — in English or Spanish.</p>
+<div class="stats"><div><b>4,700+</b><span>tiles &amp; stones</span></div><div><b>8</b><span>import partners</span></div><div><b>1</b><span>visit to decide</span></div></div>
+<a class="btn" href="#visit">Plan your visit</a></div></div></section>
+<section id="featured"><div class="wrap"><div class="head rv"><div><div class="eyebrow">Featured collections</div><h2>This season <em>in the gallery.</em></h2></div><a class="more" href="#">View all</a></div>
+<div class="grid"><a class="card rv" href="#" style="--d:0ms"><div class="ph"><img src="https://elysiumtile.com/static/images/product/750/750_2944-AMB_CALACATTA-matt.jpg" alt="EC Calacatta Gold" loading="lazy"></div><div class="meta"><h3>EC Calacatta Gold</h3><p>Porcelain · Readily available</p><span class="ask">Call for price →</span></div></a><a class="card rv" href="#" style="--d:90ms"><div class="ph"><img src="https://elysiumtile.com/static/images/product/750/750_2900-CSA_AKOYA_Ivory3060-Ivory3060%20Kry-Maxi%20Rete%20Akoya%20Ivory%20Kry_bathroom.jpg" alt="Akoya Ivory" loading="lazy"></div><div class="meta"><h3>Akoya Ivory</h3><p>Porcelain · Readily available</p><span class="ask">Call for price →</span></div></a><a class="card rv" href="#" style="--d:180ms"><div class="ph"><img src="https://elysiumtile.com/static/images/product/750/750_1645-1000_2174-1000_1645-1524507593-ambi_mod_basalt_white-60x60_graphite-60x120_mod.jpg" alt="Basalt White Chiseled" loading="lazy"></div><div class="meta"><h3>Basalt White Chiseled</h3><p>Porcelain · Readily available</p><span class="ask">Call for price →</span></div></a><a class="card rv" href="#" style="--d:0ms"><div class="ph"><img src="https://elysiumtile.com/static/images/product/750/750_3249-Amb%20Madison%20NOCE%2060x60%20STEEL%20Pearl%2060x120_V2.jpg" alt="Madison Noce" loading="lazy"></div><div class="meta"><h3>Madison Noce</h3><p>Porcelain · Readily available</p><span class="ask">Call for price →</span></div></a><a class="card rv" href="#" style="--d:90ms"><div class="ph"><img src="https://elysiumtile.com/static/images/product/750/750_2401-CSA_VIA-APPIA_Cross-Cut-Beige6060-Cross-Cut-beige730-Kry_kitchen.jpg" alt="Appia Cross Cut Beige" loading="lazy"></div><div class="meta"><h3>Appia Cross Cut Beige</h3><p>Porcelain · Readily available</p><span class="ask">Call for price →</span></div></a><a class="card rv" href="#" style="--d:180ms"><div class="ph"><img src="https://elysiumtile.com/static/images/product/750/750_1719-07_015_amb_sld_lg.jpg" alt="Bianchi Palissandro Nat" loading="lazy"></div><div class="meta"><h3>Bianchi Palissandro Nat</h3><p>Porcelain · Readily available</p><span class="ask">Call for price →</span></div></a></div></div></section>
+<section class="trade" id="trade"><div class="bgimg"><img src="https://elysiumtile.com/static/images/product/750/750_3154-06_00007004181_003_amb_sto_lg.jpg" alt="" loading="lazy"></div><div class="wrap"><div class="in rv">
+<div class="eyebrow" style="color:#e3c99c">For contractors &amp; designers</div><h2>Pro pricing, <em style="color:#d9cfbf">without the runaround.</em></h2>
+<p>Open a Pro Account and get contractor pricing on every order.</p>
+<ul><li>Bring your quote — we'll look at it</li><li>Readily available lines for fast jobs</li><li>One contact who speaks your language</li></ul>
+<a class="btn" href="#">Open a Pro Account</a></div></div></section>
+<section id="visit"><div class="wrap"><div class="head rv"><div><div class="eyebrow">Visit the showroom</div><h2>Come pick yours. <em>Ven a escoger el tuyo.</em></h2></div><a class="btn dark" href="tel:+18188002865">Call 818-800-2865</a></div>
+<div class="visit rv"><div><h4>Address</h4><p>11676 Tuxford St<br>Sun Valley, CA 91352</p></div><div><h4>Hours</h4><p>Open weekdays &amp; weekends<br><span style="font-size:17px;color:var(--soft)">Call for today's hours</span></p></div><div><h4>Talk to us</h4><p>818-800-2865<br><span style="font-size:17px;color:var(--soft)">Hablamos español</span></p></div></div></div></section>
+<footer><div class="wrap"><div class="row"><div class="logo">Modern Decor<small style="color:#8f8676">Tile &amp; Stone Gallery</small></div><div>Shop by look · Collections · For contractors · Visit</div><div>11676 Tuxford St, Sun Valley, CA 91352</div></div>
+<div class="fine">Theme preview by AR Summit Systems — design draft, not live.</div></div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px 12% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const hd=document.getElementById('hd');addEventListener('scroll',()=>hd.classList.toggle('s',scrollY>10),{passive:true});
+</script></body></html>
